@@ -4,9 +4,6 @@ Aplikasi **WebGIS interaktif** untuk memetakan ketersediaan, persebaran lokasi, 
 
 Proyek ini disusun untuk memenuhi tugas **Ujian Akhir Semester (UAS) Mata Kuliah Geoinformatika**, Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Lambung Mangkurat (2026).
 
-- **Live Website (GitHub Pages):** https://nabnna.github.io/WebGIS/
-- **Repositori Arsip Data & Proyek QGIS:** `<masukkan-link-repo-arsip-qgis-anda>`
-
 ## Anggota Kelompok 8
 
 | Nama | NIM |
@@ -26,6 +23,13 @@ Proyek ini disusun untuk memenuhi tugas **Ujian Akhir Semester (UAS) Mata Kuliah
   - *Peta Jumlah Bank Sampah per Kecamatan:* Visualisasi tematik (*choropleth*) gradasi warna biru beserta panel samping **Informasi Wilayah** (nama kecamatan, jumlah unit, dan kategori sebaran).
 - **Cari Lokasi Terdekat & Rute Google Maps:** Mendeteksi **5 bank sampah terdekat** dari posisi pengguna (**Lokasi Saya**) maupun titik pilihan pada peta (**Pilih Titik**) beserta estimasi jarak jalur jalan dan tombol **Buka Rute di Google Maps**.
 - **Visualisasi Grafik & Tabel Direktori:** Menampilkan grafik batang horizontal **Top 5 Bank Sampah**, grafik donat **Proporsi Bank Sampah per Kecamatan (%)**, serta **Tabel Direktori Lengkap Bank Sampah Kota Banjarmasin** dengan fitur pencarian kata kunci, pengurutan kolom, dan navigasi halaman.
+
+---
+
+## Repositori Terkait
+
+- **Live WebGIS (GitHub Pages):** https://nabnna.github.io/WebGIS/
+- **Repositori Source Code & Hosting WebGIS:** https://github.com/nabnna/UAS_Geoinformatika_Kelompok8
 
 ---
 

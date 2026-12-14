@@ -29,7 +29,7 @@ Proyek ini disusun untuk memenuhi tugas **Ujian Akhir Semester (UAS) Mata Kuliah
 ## Repositori Terkait
 
 - **Live WebGIS (GitHub Pages):** https://nabnna.github.io/WebGIS/
-- **Repositori Source Code & Hosting WebGIS:** https://github.com/nabnna/UAS_Geoinformatika_Kelompok8
+- **Repositori Arsip Data & Proyek QGIS:** https://github.com/nabnna/UAS_Geoinformatika_Kelompok8
 
 ---
 
